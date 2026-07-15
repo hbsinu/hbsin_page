@@ -39,14 +39,16 @@ const BACKDROP_STARS = [
   [50, 336, 1, 2.5],
 ]
 
-function Preloader() {
+function Preloader({ fading = false }) {
   return (
     <motion.div
-      className="fixed inset-0 z-50 grid min-h-[100svh] place-content-center gap-[1.2rem] p-4 bg-[radial-gradient(circle_at_30%_25%,rgba(69,136,201,0.24),transparent_36%),radial-gradient(circle_at_78%_22%,rgba(245,182,64,0.17),transparent_30%),linear-gradient(180deg,#091426_0%,#0b1528_100%)]"
+      className="fixed inset-0 z-50 grid min-h-[100svh] place-content-center gap-[1.2rem] p-4 pointer-events-none bg-[radial-gradient(circle_at_30%_25%,rgba(69,136,201,0.24),transparent_36%),radial-gradient(circle_at_78%_22%,rgba(245,182,64,0.17),transparent_30%),linear-gradient(180deg,#091426_0%,#0b1528_100%)]"
       role="status"
       aria-live="polite"
       aria-label="Loading page"
-      exit={{ opacity: 0, transition: { duration: 0.45, ease: 'easeOut' } }}
+      initial={{ opacity: 1 }}
+      animate={{ opacity: fading ? 0 : 1 }}
+      transition={{ duration: 0.45, ease: 'easeOut' }}
     >
       <svg
         className="absolute inset-0 h-full w-full"
