@@ -3,7 +3,7 @@ export const siteContent = {
     eyebrow: 'Senior Full Stack Developer',
     title: 'Hans Bernard Sinugbuhan | Full Stack Developer',
     description:
-      'I build scalable web applications, streamline technical workflows, and deliver dependable solutions from frontend to backend.',
+      "I'm a remote full-stack developer based in the Philippines. Whether you need a web app built from scratch or a dependable VA to manage your systems and workflows, I’m ready to jump in and help." ,
     primaryCta: { label: 'Explore My Work', href: '#projects' },
     secondaryCta: { label: 'Get In Touch', href: '#contact' },
     scrollCta: {
@@ -14,9 +14,9 @@ export const siteContent = {
   },
   about: {
     heading: 'About',
-    title: 'Turning complex business needs into reliable digital products.',
+    title: 'I build clean code and smooth \n technical workflows.',
     body:
-      'I am a seasoned full stack developer with a strong foundation in computer science and years of hands-on delivery. I partner with teams to build maintainable systems, improve technical processes, and ship products that create measurable business value.',
+      'I’m a full-stack developer who loves digging into complex backend logic just as much as crafting responsive user interfaces. \n Beyond just writing code, I partner with teams to untangle tricky processes, automate the boring stuff, and ship software that actually works.',
     photo: {
       src: '/about-portrait.svg',
       alt: 'Portrait of Hans Bernard Sinugbuhan',
@@ -29,9 +29,9 @@ export const siteContent = {
   },
   experience: {
     heading: 'My Experience',
-    title: 'I’ve had the pleasure to work with teams across a variety of industries.',
+    title: 'The roles that shaped how I code and problem-solve.',
     body:
-      'I’m always interested in new challenges and exciting collaborations. Here are a few roles that shaped my design and frontend approach.',
+      'I love jumping into new challenges and figuring things out with good people. These roles are a quick snapshot of how I grew into a full-stack developer.',
     resume: {
       label: 'Download Resume',
       href: '#contact',
@@ -75,50 +75,104 @@ export const siteContent = {
     ],
   },
   offerings: {
-    heading: 'What I Offer',
-    title: 'Targeted technical support from planning to production.',
+    heading: 'How I Can Help',
+    title: 'Practical technical support to keep your projects moving.',
     body:
-      'I help teams move faster with clean implementation, practical architecture, and delivery-focused execution.',
+      'No over-engineering here. I focus on building reliable systems and optimizing workflows so your entire team runs more efficiently.',
     cta: {
-      label: 'Let Us Talk',
+      label: 'Lets Talk',
       href: '#contact',
     },
     items: [
       {
-        title: 'Full Stack Development',
-        description:
-          'End-to-end development for web platforms using modern frontend frameworks and scalable backend services.',
-        icon: '◎',
-        tone: 'rose',
-      },
-      {
-        title: 'API and Workflow Integration',
-        description:
-          'Third-party and internal API integrations that automate workflows and reduce manual overhead.',
-        icon: '◫',
-        tone: 'blue',
-      },
-      {
-        title: 'Database and Reporting',
-        description:
-          'Database design, optimization, and reporting pipelines that support better decision-making.',
-        icon: '▣',
-        tone: 'gold',
-      },
-      {
-        title: 'Technical Team Enablement',
-        description:
-          'Support for planning, request allocation, and delivery discipline across cross-functional teams.',
-        icon: '◇',
-        tone: 'green',
-      },
-      {
-        title: 'Marketing Technology Support',
-        description:
-          'Hands-on implementation for marketing technology requests, tooling setup, and process improvement.',
-        icon: '✦',
-        tone: 'violet',
-      },
+    "title": "Full Stack Development",
+    "description": "Building web apps from top to bottom. I handle everything from designing clean, interactive user interfaces to setting up secure, stable servers behind the scenes.",
+    "icon": "◎",
+    "tone": "blue"
+  },
+  {
+    "title": "Smart Automations & Integrations",
+    "description": "Making your tools talk to each other. I connect third-party APIs (like payments, CRMs, or forms) so your platforms sync automatically and you can stop doing manual data entry.",
+    "icon": "◫",
+    "tone": "green"
+  },
+  {
+    "title": "Database and Reporting",
+    "description": "Organizing your data so it makes sense. I design clean database structures, fix slow queries, and build simple reporting setups so you always have the numbers you need to make decisions.",
+    "icon": "▣",
+    "tone": "gold"
+  },
+  {
+    "title": "Technical Project Management",
+    "description": "Keeping tech tasks organized. I help break down big projects, sort through incoming feature requests, and clear technical bottlenecks so your team always knows what to build next.",
+    "icon": "◇",
+    "tone": "violet"
+  },
+  {
+    "title": "Marketing Technology Support",
+    "description": "Handling the technical side of your marketing. From setting up automation tools and tracking pixels to configuring landing pages, I make sure your marketing software actually works together.",
+    "icon": "✦",
+    "tone": "rose"
+  },
+  {
+    "title": "Marketing Request Intake Platform",
+    "description": "Built a smooth intake system that cut out chaotic back-and-forth messages, made project requirements clear from day one, and helped the team launch marketing assets way faster.",
+    "icon": "↳",
+    "tone": "rose",
+    "category": "Operations"
+  },
+  {
+    "title": "Cross-Stack Product Delivery",
+    "description": "Shipped full-stack features using React, Vue, Next.js, and Node.js. Handled everything from smooth UI interactions to writing clean, stable server-side logic.",
+    "icon": "❖",
+    "tone": "green",
+    "category": "Full Stack"
+  },
+  {
+    "title": "Departmental Goal Tracking Support",
+    "description": "Kept technical projects organized and moving forward by managing request queues, breaking down big milestones, and making sure everyone hit their launch dates without the tech stress.",
+    "icon": "◈",
+    "tone": "gold",
+    "category": "Operations"
+  },
+  {
+    "title": "Workspace & Tool Management",
+    "description": "Configuring and organizing your team’s daily apps like Notion, ClickUp, Asana, or Slack. I make sure your files, tasks, and communication channels are structured cleanly so workflows feel effortless.",
+    "icon": "⧇",
+    "tone": "violet"
+  },
+  {
+    "title": "Automated Data Admin",
+    "description": "Skip the manual copy-pasting. Using custom scripts, I clean up massive, messy Google Sheets, scrape web data, or safely migrate information between your platforms without losing a thing.",
+    "icon": "▤",
+    "tone": "rose"
+  },
+  {
+    "title": "API-Driven Automation Flows",
+    "description": "Connected core tools through custom APIs to automate repetitive tasks. Saved the team hours of manual copy-pasting and kept their workflows running seamlessly.",
+    "icon": "⇄",
+    "tone": "blue",
+    "category": "Integrations"
+  },
+  {
+    "title": "Data Reporting Pipeline Improvements",
+    "description": "Fixed up slow database queries and untangled messy pipelines so the team could get clear, real-time metrics and actually trust their data dashboards.",
+    "icon": "▧",
+    "tone": "green",
+    "category": "Data"
+  },
+  {
+    "title": "Site Maintenance & Quick Fixes",
+    "description": "Day-to-day management of your existing site (WordPress, Shopify, Webflow, etc.). I handle formatting glitches, plugin updates, broken links, and minor tweaks without the expensive agency price tag.",
+    "icon": "⚙",
+    "tone": "gold"
+  },
+  {
+    "title": "Technical Support & Triaging",
+    "description": "Stepping in to handle user or client technical hiccups. I triage incoming support tickets, troubleshoot bugs, and explain solutions clearly to users without confusing jargon.",
+    "icon": "✉",
+    "tone": "violet"
+  }
     ],
   },
   stats: [
@@ -143,27 +197,27 @@ export const siteContent = {
     items: [
       {
         id: 1,
-        title: 'Frontend Engineering',
+        title: 'Frontend Development',
         description:
-          'Build responsive, maintainable interfaces with React, Vue.js, and Next.js.',
+          'Building clean, responsive user interfaces with React, Vue.js, and Next.js. I focus on making sure your site looks great, loads fast, and feels effortless for users on any device.',
       },
       {
         id: 2,
         title: 'Backend Services',
         description:
-          'Develop robust APIs and service logic with Node.js and Python for business-critical workflows.',
+          'Handling the heavy lifting behind the scenes. I use Node.js and Python to build secure APIs, manage databases, and make sure your application logic runs smoothly without a hitch.'
       },
       {
         id: 3,
-        title: 'System Integration',
+        title: 'Smart Automations & Integrations',
         description:
-          'Integrate external platforms like Google Cloud APIs, Stripe, Typeform, and automation tools.',
+          'Making your tech stack talk to each other. I connect external platforms like Stripe, Zapier, and Google Cloud APIs to automate repetitive tasks and stop manual data entry.',
       },
       {
         id: 4,
         title: 'Technical Operations',
         description:
-          'Improve internal workflows, request routing, and delivery processes to increase team efficiency.',
+          'Taking the technical chores off your plate. I organize internal workflows, streamline tool setups, and fix operational bottlenecks so your business runs like clockwork.',
       },
     ],
   },
@@ -174,51 +228,87 @@ export const siteContent = {
     items: [
       {
         id: 1,
-        title: 'Marketing Request Intake Platform',
+        title: 'Dashboard CRM',
         description:
-          'Designed and implemented an intake workflow that improved request clarity, assignment, and turnaround time.',
-        category: 'Operations',
-        href: '#contact',
+          "A personal CRM and operations dashboard built with Next.js. This demo also folds in other back-end features I've been building for smaller side projects.",
+        category: 'Full Stack',
+        tags: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Python', 'FastAPI', 'React Canvas', 'shadcn/ui'],
+        sampleUrl: 'https://dashboard-crm-black.vercel.app/en',
+        href: 'https://dashboard-crm-black.vercel.app/en',
+        screenshots: {
+          desktop: '/projects/dashboard-crm-desktop.jpg',
+          mobile: '/projects/dashboard-crm-mobile.jpg',
+        },
       },
       {
         id: 2,
-        title: 'Cross-Stack Product Delivery',
+        title: 'Bar Reviewer',
         description:
-          'Delivered full-stack product features across React, Vue.js, Next.js, FastAPI, and Node.js.',
-        category: 'Full Stack',
-        href: '#contact',
+          "A web app that helps exam takers review, covering every syllabus item in the subject's semester coverage. Built with HTML and CSS first, then React, and gradually evolved into a Next.js app.",
+        category: 'Web App',
+        tags: ['Next.js', 'TypeScript', 'Tailwind CSS', 'shadcn/ui', 'React'],
+        sampleUrl: 'https://law-reviewer-ca.vercel.app/',
+        href: 'https://law-reviewer-ca.vercel.app/',
+        screenshots: {
+          desktop: '/projects/bar-reviewer-desktop.jpg',
+          mobile: '/projects/bar-reviewer-mobile.jpg',
+        },
       },
       {
         id: 3,
-        title: 'API-Driven Automation Flows',
+        title: 'Flowforge App – Automation Builder',
         description:
-          'Implemented API-driven automations that reduced repetitive work and improved process consistency.',
-        category: 'Integrations',
-        href: '#contact',
+          'An automation builder that connects the web apps your team already uses — build custom workflows and automate repetitive tasks across services without writing code. The natural progression of my Dashboard CRM Full Auto work, and a 1:1 demo of the app I deployed for a client.',
+        category: 'Automation',
+        tags: ['Next.js', 'Tailwind CSS', 'Vercel', 'shadcn/ui'],
+        sampleUrl: 'https://flowforge-snowy.vercel.app/en',
+        href: 'https://flowforge-snowy.vercel.app/en',
+        screenshots: {
+          desktop: '/projects/flowforge-desktop.jpg',
+          mobile: '/projects/flowforge-mobile.jpg',
+        },
       },
       {
         id: 4,
-        title: 'Data Reporting Pipeline Improvements',
+        title: 'Iron Pulse – E-Commerce App Demo',
         description:
-          'Improved reporting reliability through better data handling and clearer access to operational insights.',
-        category: 'Data',
-        href: '#contact',
+          "A demo replica of an e-commerce app I built for a client, showcasing the features and functionality of the original. I've built and managed several of these throughout my career — full-stack e-commerce from scratch, plus ongoing management for clients.",
+        category: 'E-Commerce',
+        tags: ['Next.js', 'Tailwind CSS', 'Vercel', 'GA4'],
+        sampleUrl: 'https://iron-pulse-web.vercel.app/',
+        href: 'https://iron-pulse-web.vercel.app/',
+        screenshots: {
+          desktop: '/projects/iron-pulse-desktop.jpg',
+          mobile: '/projects/iron-pulse-mobile.jpg',
+        },
       },
       {
         id: 5,
-        title: 'Departmental Goal Tracking Support',
+        title: 'SCRIBE – Local Desktop App',
         description:
-          'Supported departmental goals by aligning technical deliverables with planning cycles and execution milestones.',
-        category: 'Operations',
-        href: '#contact',
+          'An offline desktop app built with Electron and React that helps organize exam answers, with a type-tester to improve typing speed and accuracy. Most of our law school population adopted it, the results have been very positive, and I keep adding features.',
+        category: 'Desktop App',
+        tags: ['Node.js', 'Express', 'WebSockets', 'React', 'Electron'],
+        sampleUrl: 'https://scribe-swart.vercel.app/',
+        href: 'https://scribe-swart.vercel.app/',
+        screenshots: {
+          desktop: '/projects/scribe-desktop.jpg',
+          mobile: '/projects/scribe-mobile.jpg',
+        },
       },
       {
         id: 6,
-        title: 'Customer Workflow Integration',
+        title: 'Pygmalion – Billboard Site Demo',
         description:
-          'Unified payment, communication, and productivity tools into a more cohesive technical workflow.',
-        category: 'Integrations',
-        href: '#contact',
+          "A demo of the one-page billboard sites I build for clients who just want a simple website for their digital footprint. This one uses Vite, React, and Tailwind CSS, but I build them with whatever fits the client's needs.",
+        category: 'Web App',
+        tags: ['Node.js', 'React', 'Vite', 'Tailwind CSS', 'WordPress', 'Canva', 'Wix', 'SquareSpace'],
+        sampleUrl: 'https://pygmalion-gsap.vercel.app/',
+        href: 'https://pygmalion-gsap.vercel.app/',
+        screenshots: {
+          desktop: '/projects/pygmalion-desktop.jpg',
+          mobile: '/projects/pygmalion-mobile.jpg',
+        },
       },
     ],
   },

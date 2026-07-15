@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
-import './App.css'
-import './components/shared.css'
+import { MotionConfig } from 'framer-motion'
 import AboutSection from './components/AboutSection'
+import { AmbientBackdrop } from './components/Decorations'
 import ContactSection from './components/ContactSection'
 import CtaSection from './components/CtaSection'
 import FooterSection from './components/FooterSection'
@@ -10,7 +10,6 @@ import ExperienceSection from './components/ExperienceSection'
 import OfferSection from './components/OfferSection'
 import Preloader from './components/Preloader'
 import ProjectsSection from './components/ProjectsSection'
-import SkillsSection from './components/SkillsSection'
 import { siteContent } from './content/siteContent'
 
 function App() {
@@ -29,21 +28,24 @@ function App() {
   }
 
   return (
-    <div className="portfolio-app">
-      <main>
-        <HeroSection content={siteContent.hero} />
-        <AboutSection content={siteContent.about} services={siteContent.services} />
-        <ExperienceSection content={siteContent.experience} />
-        <OfferSection content={siteContent.offerings} />
-        {/* <StatsSection stats={siteContent.stats} /> */}
-        {/* <SkillsSection content={siteContent.skills} /> */}
-        <ProjectsSection content={siteContent.projects} />
-        <CtaSection content={siteContent.cta} />
-        <ContactSection content={siteContent.contact} />
-      </main>
+    <MotionConfig reducedMotion="user">
+      <div className="portfolio-app">
+        <AmbientBackdrop />
+        <main>
+          <HeroSection content={siteContent.hero} />
+          <AboutSection content={siteContent.about} services={siteContent.services} />
+          <ExperienceSection content={siteContent.experience} />
+          <OfferSection content={siteContent.offerings} />
+          {/* <StatsSection stats={siteContent.stats} /> */}
+          {/* <SkillsSection content={siteContent.skills} /> */}
+          <ProjectsSection content={siteContent.projects} />
+          {/* <CtaSection content={siteContent.cta} /> */}
+          <ContactSection content={siteContent.contact} />
+        </main>
 
-      <FooterSection content={siteContent.footer} />
-    </div>
+        <FooterSection content={siteContent.footer} />
+      </div>
+    </MotionConfig>
   )
 }
 

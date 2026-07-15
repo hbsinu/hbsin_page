@@ -1,6 +1,98 @@
+/* 1. Google Fonts must come before any generated rules */
 @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap');
 
+/* 2. Inject Tailwind's core styles and utilities */
+@import "tailwindcss";
+
+/* 2. Link your existing tokens to Tailwind's utility system */
+@theme {
+  --color-bg-main: #0b1528;
+  --color-text-main: #e6f1ff;
+  --color-text-light-strong: #223248;
+  --color-text-muted-strong: #5f7492;
+
+  --color-surface-dark: #132f4c;
+  --color-surface-dark-border: rgba(122, 153, 191, 0.32);
+  --color-surface-light: #f3f7fd;
+  --color-surface-light-border: rgba(107, 133, 168, 0.35);
+
+  --color-accent-gold: #f5b640;
+
+  --font-display: 'Sora', 'Segoe UI', sans-serif;
+  --font-body: 'Manrope', 'Segoe UI', sans-serif;
+  --animate-hero-bounce: hero-scroll-bounce 1.4s ease-in-out infinite;
+
+  @keyframes hero-scroll-bounce {
+    0%, 100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(4px);
+    }
+  }
+}
+
+/* 3. Shared component utilities (used across multiple components) */
+@layer components {
+  .portfolio-app {
+    min-height: 100svh;
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 2.2rem 1.15rem 2.1rem;
+
+    @media (max-width: 640px) {
+      padding: 1.35rem 0.85rem 1.5rem;
+    }
+  }
+
+  .section {
+    margin-top: 1.15rem;
+    border-radius: 1.35rem;
+
+    @media (max-width: 640px) {
+      margin-top: 0.85rem;
+    }
+  }
+
+  .section-light {
+    padding: clamp(1.3rem, 2.5vw, 2.1rem);
+    border: 1px solid rgba(132, 166, 205, 0.3);
+    background: linear-gradient(145deg, rgba(18, 44, 72, 0.78), rgba(14, 34, 57, 0.9));
+    box-shadow: 0 18px 36px rgba(4, 14, 35, 0.28);
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    padding: 0.62rem 1.05rem;
+    border: 1px solid transparent;
+    transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+
+    &:hover {
+      transform: translateY(-2px);
+    }
+  }
+
+  .btn-primary {
+    background: linear-gradient(120deg, var(--accent-gold), #ffcb66);
+    color: #2b2102;
+  }
+
+  .btn-ghost {
+    border-color: rgba(216, 232, 247, 0.56);
+    color: var(--text-main);
+    background: rgba(16, 41, 69, 0.36);
+  }
+}
+
+/* 4. Global base styles */
 :root {
+  /* Retaining original names so older stylesheets don't break */
   --bg-main: #0b1528;
   --text-main: #e6f1ff;
   --text-light-strong: #223248;
