@@ -324,6 +324,12 @@ export const siteContent = {
     description:
       'Share your goals, timeline, and technical priorities. I will respond with practical next steps.',
     email: 'hb.sinugbuhan@gmail.com',
+    resume: {
+      href: '/Hans-Bernard-Sinugbuhan-Resume.pdf',
+      viewLabel: 'View Resume',
+      downloadLabel: 'Download PDF',
+      fileName: 'Hans-Bernard-Sinugbuhan-Resume.pdf',
+    },
   },
   footer: {
     copyright: '© 2026 Hans Bernard Sinugbuhan. All rights reserved.',

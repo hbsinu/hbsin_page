@@ -138,6 +138,31 @@ function ContactSection({ content }) {
           <a href={`mailto:${content.email}`} className="inline-block mt-[0.3rem] text-[#88d7ef] no-underline font-bold">
             {content.email}
           </a>
+          {content.resume ? (
+            <>
+              <p className="mt-[0.75rem] mb-0 border-t border-[rgba(123,158,197,0.25)] pt-[0.7rem] text-[#9fb7d5] text-[0.82rem] uppercase tracking-[0.08em]">
+                Resume
+              </p>
+              <div className="mt-[0.3rem] flex flex-wrap items-center gap-x-[0.6rem] gap-y-[0.2rem]">
+                <a
+                  href={content.resume.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-block text-[#88d7ef] no-underline font-bold"
+                >
+                  {content.resume.viewLabel}
+                </a>
+                <span className="text-[rgba(159,183,213,0.5)]" aria-hidden="true">·</span>
+                <a
+                  href={content.resume.href}
+                  download={content.resume.fileName}
+                  className="inline-block text-[#88d7ef] no-underline font-bold"
+                >
+                  {content.resume.downloadLabel}
+                </a>
+              </div>
+            </>
+          ) : null}
           <p className="mt-[0.75rem] mb-0 border-t border-[rgba(123,158,197,0.25)] pt-[0.7rem] text-[0.8rem] leading-[1.5] text-[#9fb7d5]">
             Note: this form runs on a free email service and may occasionally be unavailable. If your
             message does not go through, please email me directly.

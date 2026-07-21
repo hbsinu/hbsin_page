@@ -129,21 +129,6 @@ function Preloader({ fading = false }) {
           })}
         </svg>
       </div>
-
-      <motion.p
-        className="relative m-0 text-center text-[0.85rem] uppercase tracking-[0.22em] text-[#c7d9ee]"
-        initial={{ opacity: 0, y: 6 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ delay: 0.35, duration: 0.5, ease: 'easeOut' }}
-      >
-        Aligning the stars
-        <motion.span
-          animate={{ opacity: [0, 1, 0] }}
-          transition={{ duration: 1.1, repeat: Infinity, ease: 'easeInOut' }}
-        >
-          …
-        </motion.span>
-      </motion.p>
     </motion.div>
   )
 }
